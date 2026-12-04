@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#fffaf4">
+    <title>VANRENT | Sewa Hiace &amp; Innova Terlengkap di CIREBON</title>
+    <meta name="description"
+        content="Sewa mobil di Cirebon bersama VANRENT, beroperasi sejak 2016. Pilihan Avanza, Innova Reborn, Zenix Hybrid dan HiAce. Layanan lepas kunci, dengan driver, bulanan dan tahunan. Hubungi 08122985264.">
+    <meta property="og:title" content="VANRENT — Sewa Hiace &amp; Innova Terlengkap di CIREBON">
+    <meta property="og:description" content="Pilih kendaraan sesuai perjalanan Anda. Sewa harian, bulanan dan tahunan.">
+    <meta property="og:type" content="website">
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script
+        type="application/ld+json">{"@context":"https://schema.org","@type":"AutoRental","name":"VANRENT","foundingDate":"2016","telephone":"+628122985264","address":{"@type":"PostalAddress","streetAddress":"Jl. Sunyaragi No.16, Sunyaragi, Kec. Kesambi","addressLocality":"Cirebon","addressRegion":"Jawa Barat","postalCode":"45132","addressCountry":"ID"},"sameAs":["https://www.instagram.com/vanrent.idn/","https://www.tiktok.com/@vanrentcarcirebon"]}</script>
+</head>
+
+<body>
+    <a class="skip" href="#main">Lewati navigasi</a>
+    <div class="topbar">
+        <div class="wrap topinner"><span><span class="pin">●</span> Cirebon, Jawa Barat</span>
+            <div><a href="https://www.instagram.com/vanrent.idn/" target="_blank" rel="noopener">Instagram</a><a
+                    href="https://www.tiktok.com/@vanrentcarcirebon" target="_blank" rel="noopener">TikTok</a><a
+                    href="tel:+628122985264">0812 2985 264</a></div>
+        </div>
+    </div>
+    <header class="header">
+        <div class="wrap nav"><a class="brand" href="#beranda" aria-label="VANRENT beranda"><img src="assets/logo.webp"
+                    alt="VANRENT — Best Car Rental Service" width="2048" height="388"></a><button class="menu"
+                type="button" aria-expanded="false" aria-controls="navigation"
+                aria-label="Buka menu"><span></span><span></span><span></span></button>
+            <nav id="navigation" aria-label="Navigasi utama"><a href="#beranda">Beranda</a><a
+                    href="#armada">Armada</a><a href="#layanan">Layanan</a><a href="#tentang">Tentang Kami</a><a
+                    href="#cara-sewa">Cara Sewa</a><a href="#kontak">Kontak</a></nav><a class="btn navcta"
+                href="#reservasi">Pesan sekarang <span aria-hidden="true">↗</span></a>
+        </div>
+    </header>
+    <main id="main">
+        <section class="hero" id="beranda">
+            <div class="wrap hero-inner">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span></span> RENTAL MOBIL CIREBON · SEJAK 2016</p>
+                    <h1>Perjalanan Anda,<br><em>pilihan Anda.</em></h1>
+                    <p class="lead">Dari agenda harian hingga perjalanan bersama rombongan. Temukan kendaraan yang
+                        sesuai dengan kebutuhan Anda bersama VANRENT.</p>
+                    <div class="hero-actions"><a class="btn" href="#armada">Jelajahi armada <span>↗</span></a><a
+                            class="textlink" href="https://wa.me/628122985264" target="_blank" rel="noopener">Hubungi
+                            kami <span>→</span></a></div>
+                    <div class="hero-meta"><span>Lepas kunci</span><span>Dengan driver</span><span>Kontrak jangka
+                            panjang</span></div>
+                </div>
+                <div class="hero-art" aria-label="Foto referensi Innova Zenix HEV">
+                    <div class="art-top"><span>VANRENT / CIREBON</span><span>01 — 06</span></div>
+                    <div class="art-type" aria-hidden="true">GO<br>FURTHER.</div>
+                    <div class="road"></div><img src="assets/zenix.webp" alt="Toyota Innova Zenix HEV putih"
+                        class="hero-car" width="688" height="408">
+                    <div class="art-bottom"><span><strong>Berangkat dengan pilihan tepat.</strong><br>MPV &amp;
+                            Minibus</span><small>Foto referensi Zenix HEV</small></div>
+                </div>
+            </div>
+        </section>
+        <section id="reservasi" class="wrap booking-wrap">
+            <div class="booking">
+                <div class="booking-head">
+                    <div>
+                        <p class="eyebrow"><span></span> RENCANAKAN PERJALANAN</p>
+                        <h2>Ajukan pemesanan</h2>
+                    </div>
+                    <p>Konfirmasi ketersediaan langsung dengan admin.</p>
+                </div>
+                <form id="booking-form">
+                    <div class="fields"><label>Layanan<select id="service" name="service">
+                                <option value="car">Lepas kunci / Car Only</option>
+                                <option value="driver">Mobil + Driver</option>
+                                <option value="monthly">Bulanan / Monthly</option>
+                                <option value="yearly">Tahunan / Yearly</option>
+                            </select></label><label>Kendaraan<select id="vehicle" name="vehicle" required>
+                                <option value="">Pilih kendaraan</option>
+                            </select></label><label>Tanggal mulai<input id="start" name="start" type="date"
+                                required></label><label>Jam mulai<input id="time" name="time" type="time" value="08:00"
+                                required></label><label><span id="duration-label">Durasi (hari)</span><input
+                                id="duration" name="duration" type="number" min="1" max="365" step="1" value="1"
+                                required></label><button class="btn booking-btn" type="submit">Tanya ketersediaan
+                            <span>↗</span></button></div>
+                    <p class="form-note" id="booking-summary" aria-live="polite">Permintaan dikirim melalui WhatsApp;
+                        bukan konfirmasi booking otomatis.</p>
+                </form>
+            </div>
+        </section>
+        <section id="armada" class="wrap section fleet">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow"><span></span> PILIH KENDARAAN</p>
+                    <h2>Armada untuk setiap agenda.</h2>
+                    <p>Pilih mobil berdasarkan kebutuhan perjalanan Anda.</p>
+                </div><span class="index-label">01 / ARMADA</span>
+            </div>
+            <div class="filters" aria-label="Filter armada"><button type="button" class="filter active"
+                    data-filter="all" aria-pressed="true">Semua armada <span>06</span></button><button type="button"
+                    class="filter" data-filter="car" aria-pressed="false">Car Only</button><button type="button"
+                    class="filter" data-filter="driver" aria-pressed="false">Car + Driver</button></div>
+            <div id="fleet-grid" class="fleet-grid"></div>
+            <p class="price-note">Harga mulai dari sesuai layanan yang tercantum. Tarif akhir, periode tarif, ketentuan
+                sewa dan ketersediaan dikonfirmasi oleh admin. Foto merupakan referensi model; warna dan varian unit
+                aktual dapat berbeda.</p><noscript>
+                <p>Aktifkan JavaScript untuk melihat katalog, atau hubungi <a href="https://wa.me/628122985264">admin
+                        VANRENT</a>.</p>
+            </noscript>
+        </section>
+        <section id="layanan" class="services section">
+            <div class="wrap">
+                <div class="section-head">
+                    <div>
+                        <p class="eyebrow"><span></span> LAYANAN KAMI</p>
+                        <h2>Sewa sesuai kebutuhan Anda.</h2>
+                    </div><span class="index-label">02 / LAYANAN</span>
+                </div>
+                <div class="service-grid">
+                    <article class="service"><span class="service-no">01</span>
+                        <h3>Car Only</h3>
+                        <p>Mobil lepas kunci untuk perjalanan pribadi dengan fleksibilitas waktu.</p><button
+                            type="button" class="service-link" data-service="car">Pilih layanan <span>↗</span></button>
+                    </article>
+                    <article class="service"><span class="service-no">02</span>
+                        <h3>Car + Driver</h3>
+                        <p>Perjalanan keluarga, rombongan, maupun kebutuhan acara dengan pengemudi.</p><button
+                            type="button" class="service-link" data-service="driver">Pilih layanan
+                            <span>↗</span></button>
+                    </article>
+                    <article class="service long"><span class="service-no">03</span>
+                        <h3>Monthly</h3>
+                        <p>Penyewaan bulanan untuk kebutuhan mobilitas pribadi maupun operasional bisnis.</p><button
+                            type="button" class="service-link" data-service="monthly">Minta penawaran
+                            <span>↗</span></button>
+                    </article>
+                    <article class="service long"><span class="service-no">04</span>
+                        <h3>Yearly</h3>
+                        <p>Kontrak tahunan untuk kebutuhan kendaraan jangka panjang perusahaan.</p><button type="button"
+                            class="service-link" data-service="yearly">Minta penawaran <span>↗</span></button>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section class="about section" id="tentang" aria-labelledby="about-title">
+            <div class="wrap">
+                <div class="about-layout">
+                    <div class="about-copy">
+                        <p class="eyebrow"><span></span> TENTANG VANRENT</p>
+                        <h2 id="about-title">Satu dekade perjalanan.<br>Berawal dari Cirebon.</h2>
+                        <p>Sejak 2016, VANRENT hadir untuk memenuhi kebutuhan mobilitas pelanggan perorangan. Sejak
+                            2017, kami juga melayani pelanggan korporat, dengan pilihan sewa lepas kunci, mobil dengan
+                            pengemudi, serta kontrak bulanan dan tahunan.</p>
+                        <p>Dari perjalanan pribadi hingga kebutuhan operasional perusahaan, kami menyediakan pilihan
+                            armada untuk berbagai agenda Anda.</p><a class="textlink" href="#kontak">Kenali VANRENT
+                            <span aria-hidden="true">→</span></a>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat stat-bookings"><strong>10.000++</strong>
+                            <h3>Pesanan tercatat</h3>
+                            <p>Sejak 2016</p>
+                        </div>
+                        <div class="stat"><strong>2016</strong>
+                            <h3>Awal perjalanan</h3>
+                            <p>Beroperasi sejak 2016</p>
+                        </div>
+                        <div class="stat"><strong class="stat-segments">B2B &amp; B2C</strong>
+                            <h3>Personal &amp; korporat</h3>
+                            <p>Layanan korporat sejak 2017</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="wrap section how" id="cara-sewa">
+            <div class="section-head">
+                <div>
+                    <p class="eyebrow"><span></span> PROSES PEMESANAN</p>
+                    <h2>Siap jalan dalam tiga langkah.</h2>
+                </div><span class="index-label">03 / CARA SEWA</span>
+            </div>
+            <div class="steps">
+                <article><span>01</span>
+                    <h3>Pilih kendaraan</h3>
+                    <p>Tentukan layanan, kendaraan dan tanggal perjalanan.</p>
+                </article>
+                <article><span>02</span>
+                    <h3>Hubungi admin</h3>
+                    <p>Kirim permintaan WhatsApp untuk konfirmasi harga, jadwal dan persyaratan.</p>
+                </article>
+                <article><span>03</span>
+                    <h3>Konfirmasi &amp; berangkat</h3>
+                    <p>Selesaikan pemesanan sesuai arahan admin VANRENT.</p>
+                </article>
+            </div>
+        </section>
+        <section class="wrap contact-wrap" id="kontak">
+            <div class="contact">
+                <div>
+                    <p class="eyebrow"><span></span> HUBUNGI VANRENT</p>
+                    <h2>Ke mana tujuan Anda berikutnya?</h2>
+                    <p>Kami siap membantu memilih kendaraan dan layanan untuk kebutuhan perjalanan Anda.</p><a
+                        class="btn"
+                        href="https://wa.me/628122985264?text=Halo%20VANRENT%2C%20saya%20ingin%20bertanya%20tentang%20sewa%20mobil."
+                        target="_blank" rel="noopener">Chat via WhatsApp <span>↗</span></a>
+                </div>
+                <div class="address">
+                    <p class="eyebrow">KANTOR VANRENT</p><strong>Sunyaragi, Cirebon</strong>
+                    <p>Jl. Sunyaragi No.16, Sunyaragi, Kec. Kesambi, Kota Cirebon, Jawa Barat 45132</p><a
+                        href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Sunyaragi%20No.16%2C%20Sunyaragi%2C%20Kesambi%2C%20Kota%20Cirebon%2C%20Jawa%20Barat%2045132"
+                        target="_blank" rel="noopener">Buka Google Maps ↗</a><a href="tel:+628122985264">0812 2985
+                        264</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap footer-grid">
+            <div><a class="brand footer-brand" href="#beranda"><img src="assets/logo.webp" alt="VANRENT" width="2048"
+                        height="388"></a>
+                <p>Rental mobil di Cirebon untuk kebutuhan pribadi, perjalanan bersama, dan mobilitas perusahaan.</p>
+            </div>
+            <div>
+                <h3>Jelajahi</h3><a href="#armada">Armada</a><a href="#layanan">Layanan</a><a href="#tentang">Tentang
+                    kami</a><a href="#cara-sewa">Cara sewa</a>
+            </div>
+            <div>
+                <h3>Media sosial</h3><a href="https://www.instagram.com/vanrent.idn/" target="_blank"
+                    rel="noopener">Instagram ↗</a><a href="https://www.tiktok.com/@vanrentcarcirebon" target="_blank"
+                    rel="noopener">TikTok ↗</a><a href="https://wa.me/628122985264" target="_blank"
+                    rel="noopener">WhatsApp ↗</a>
+            </div>
+            <div>
+                <h3>Hubungi kami</h3><a href="tel:+628122985264">0812 2985 264</a>
+                <p>Sunyaragi, Kota Cirebon<br>Jawa Barat 45132</p>
+            </div>
+        </div>
+        <div class="wrap foot-bottom"><span>© <span id="year">2026</span> VANRENT.</span><span>Best Car Rental
+                Service</span></div>
+    </footer>
+    <a class="floating" href="https://wa.me/628122985264" target="_blank" rel="noopener"
+        aria-label="Hubungi VANRENT via WhatsApp"><svg viewBox="0 0 24 24" width="24" height="24" fill="none"
+            stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+            <path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.2-4.5a8.5 8.5 0 1 1 16.3-4Z" />
+            <path
+                d="M8 7.8c-.8 1.8.8 4.1 2.4 5.5 1.5 1.4 4 2.4 5.3 1.2l.6-1.1-2.7-1.4-.8 1c-1.4-.7-2.5-1.7-3.2-3l.6-.9L9 7.4Z"
+                fill="currentColor" stroke="none" />
+        </svg><span>WhatsApp</span></a>
+</body>
+
+</html>
