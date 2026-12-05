@@ -13,3 +13,43 @@
 .why{background:#2d302b;color:#fff}.why h2,.why h3{color:#fff}.why p{color:#d6d8d3}.why .eyebrow{color:#ffb25b}.why .steps article{border-top-color:#4a4e47}.why .steps p{max-width:340px}.why .legal-note{margin-top:26px;font-size:13px;color:#b6bcb3}
 .footer .legal-address{font-size:12px;color:#b6bcb3;margin-top:8px}
 @media(max-width:760px){.service.wide{flex-direction:column;align-items:flex-start;gap:10px}.service.wide .service-no{margin-bottom:6px}.service.wide h3{white-space:normal}.service.wide p{margin-bottom:10px}}
+
+/* Animasi tombol */
+.btn,.service-link,.filter,.floating{transition:background .2s,color .2s,border-color .2s,box-shadow .2s,transform .2s}
+.btn{position:relative;overflow:hidden}
+.btn::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 30%,#ffffff66 50%,transparent 70%);transform:translateX(-120%)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px #ef851846}
+.btn:hover::after{transform:translateX(120%);transition:transform .6s ease}
+.btn:active{transform:translateY(0) scale(.97);box-shadow:none}
+.btn span,.service-link span{display:inline-block;transition:transform .2s}
+.btn:hover span,.service-link:hover span{transform:translate(3px,-3px)}
+.filter:hover{border-color:#e7a25b;background:#fff7ec;transform:translateY(-1px)}
+.filter:active{transform:scale(.96)}
+.floating:hover{transform:translateY(-2px);box-shadow:0 8px 20px #132c2340}
+.floating:active{transform:scale(.96)}
+.floating{animation:wa-pulse 2.6s ease-out 1.5s 3}
+@keyframes wa-pulse{0%{box-shadow:0 4px 15px #132c2326,0 0 0 0 #22674366}70%{box-shadow:0 4px 15px #132c2326,0 0 0 14px #22674300}100%{box-shadow:0 4px 15px #132c2326,0 0 0 0 #22674300}}
+
+/* Efek hover kartu (hanya perangkat yang punya kursor) */
+.vehicle-visual img{transition:transform .5s ease,opacity .4s ease}
+@media(hover:hover){
+.vehicle,.service{transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+.vehicle:hover{transform:translateY(-6px);box-shadow:0 16px 32px #362b1b1f;border-color:#e7a25b}
+.vehicle:hover .vehicle-visual img{transform:scale(1.05)}
+.service:hover{transform:translateY(-4px);box-shadow:0 12px 26px #362b1b1a;border-color:#e7a25b}
+.service.long:hover{border-color:#ffb25b}
+.vehicle.skeleton:hover{transform:none;box-shadow:none;border-color:var(--line)}
+}
+
+/* Skeleton shimmer saat memuat */
+.sk{position:relative;overflow:hidden;background:#ece8e1}
+.sk::after,.vehicle-visual.is-loading::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 20%,#ffffffb8 50%,transparent 80%);transform:translateX(-100%);animation:shimmer 1.4s ease-in-out infinite}
+@keyframes shimmer{to{transform:translateX(100%)}}
+.sk-line{display:block;height:14px;border-radius:6px;margin-bottom:12px}
+.sk-line.w60{width:60%;height:22px}
+.sk-line.w40{width:40%}
+.sk-line.sk-price{width:55%;height:24px;margin:22px 0 0}
+.vehicle-visual.sk{background:#ece8e1}
+.vehicle-visual.is-loading{background:#ece8e1}
+.vehicle-visual.is-loading img{opacity:0}
+.vehicle-visual .kind{z-index:1}
