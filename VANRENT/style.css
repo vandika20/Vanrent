@@ -7,3 +7,9 @@
 /* Foto katalog dan rekam jejak V3 */
 .vehicle-visual:has(.real-photo){background:#fff}.vehicle-visual img.real-photo{width:94%;height:81%;object-fit:contain;margin-top:8px}.vehicle-visual .illustration{background:#ffffffdf;padding:1px 4px;border-radius:3px}.hero-car{width:94%;left:3%;top:12%;height:76%;filter:none}.stat-bookings{grid-column:1/-1}.stat-bookings strong{font-size:clamp(42px,6vw,74px)}
 @media(max-width:760px){.hero-car{width:98%;left:1%;top:12%;height:77%}.vehicle-visual img.real-photo{height:76%;margin-top:10px}.stat-bookings strong{font-size:49px}}
+
+/* Layanan Pick Up / Drop Off, keunggulan, dan alamat badan hukum */
+.service.wide{grid-column:1/-1;min-height:0;flex-direction:row;align-items:center;gap:24px;background:#fff0dd;border-color:#f1d7b4}.service.wide .service-no{margin:0}.service.wide h3{margin:0;white-space:nowrap}.service.wide p{margin:0;flex:1}.service.wide .service-link{margin:0;white-space:nowrap}
+.why{background:#2d302b;color:#fff}.why h2,.why h3{color:#fff}.why p{color:#d6d8d3}.why .eyebrow{color:#ffb25b}.why .steps article{border-top-color:#4a4e47}.why .steps p{max-width:340px}.why .legal-note{margin-top:26px;font-size:13px;color:#b6bcb3}
+.footer .legal-address{font-size:12px;color:#b6bcb3;margin-top:8px}
+@media(max-width:760px){.service.wide{flex-direction:column;align-items:flex-start;gap:10px}.service.wide .service-no{margin-bottom:6px}.service.wide h3{white-space:normal}.service.wide p{margin-bottom:10px}}
