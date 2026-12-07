@@ -32,33 +32,48 @@
                     alt="VANRENT — Best Car Rental Service" width="2048" height="388"></a><button class="menu"
                 type="button" aria-expanded="false" aria-controls="navigation"
                 aria-label="Buka menu"><span></span><span></span><span></span></button>
-            <nav id="navigation" aria-label="Navigasi utama"><a href="#beranda">Beranda</a><a
+            <nav id="navigation" aria-label="Navigasi utama"><a href="#beranda" class="active" aria-current="true">Beranda</a><a
                     href="#armada">Armada</a><a href="#layanan">Layanan</a><a href="#tentang">Tentang Kami</a><a
                     href="#cara-sewa">Cara Sewa</a><a href="#kontak">Kontak</a></nav><a class="btn navcta"
                 href="#reservasi">Pesan sekarang <span aria-hidden="true">↗</span></a>
         </div>
     </header>
     <main id="main">
-        <section class="hero" id="beranda">
-            <div class="wrap hero-inner">
-                <div class="hero-copy">
-                    <p class="eyebrow"><span></span> RENTAL MOBIL CIREBON · SEJAK 2015</p>
-                    <h1>Perjalanan Anda,<br><em>pilihan Anda.</em></h1>
-                    <p class="lead">Dari agenda harian hingga perjalanan bersama rombongan. Temukan kendaraan yang
-                        sesuai dengan kebutuhan Anda bersama VANRENT.</p>
-                    <div class="hero-actions"><a class="btn" href="#armada">Jelajahi armada <span>↗</span></a><a
-                            class="textlink" href="https://wa.me/628122985264" target="_blank" rel="noopener">Hubungi
-                            kami <span>→</span></a></div>
-                    <div class="hero-meta"><span>Lepas kunci</span><span>Dengan driver</span><span>Pick up / Drop off</span><span>Kontrak jangka
-                            panjang</span></div>
+        <section class="hx" id="beranda">
+            <div class="wrap hx-inner">
+                <div class="hx-copy">
+                    <p class="hx-badge"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l7 3v6c0 4.2-2.9 7.6-7 9-4.1-1.4-7-4.8-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg> Rental mobil Cirebon · sejak 2015</p>
+                    <h1>Perjalanan nyaman,<br>armada terawat.<br><em>Sewa di Cirebon.</em></h1>
+                    <p class="hx-lead">Dari agenda harian hingga perjalanan rombongan, temukan kendaraan yang sesuai kebutuhan Anda bersama VANRENT.</p>
+                    <div class="hx-actions"><a class="btn" href="#armada">Jelajahi armada <span aria-hidden="true">↗</span></a><a
+                            class="textlink" href="https://wa.me/628122985264" target="_blank" rel="noopener">Hubungi kami <span aria-hidden="true">→</span></a></div>
+                    <div class="hx-stat"><b aria-hidden="true">10K+</b><span>Pesanan tercatat sejak awal beroperasi</span></div>
+                    <a class="hx-go" href="#armada" aria-label="Lihat armada"><i></i><span aria-hidden="true">→</span><i></i></a>
+                    <div class="hx-why">
+                        <h2><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8 6.8 19.6l1-5.8L3.5 9.7l5.9-.9L12 3.5z"/></svg> Mengapa VANRENT</h2>
+                        <p>Armada maksimal 5 tahun, perawatan di bengkel resmi, dan driver profesional untuk perjalanan yang nyaman.</p>
+                    </div>
                 </div>
-                <div class="hero-art" aria-label="Foto referensi Innova Zenix HEV">
-                    <div class="art-top"><span>VANRENT / CIREBON</span><span>01 — 06</span></div>
-                    <div class="art-type" aria-hidden="true">GO<br>FURTHER.</div>
-                    <div class="road"></div><img src="assets/zenix.webp" alt="Toyota Innova Zenix HEV putih"
-                        class="hero-car" width="688" height="408">
-                    <div class="art-bottom"><span><strong>Berangkat dengan pilihan tepat.</strong><br>MPV &amp;
-                            Minibus</span><small>Foto referensi Zenix HEV</small></div>
+                <div class="hx-art" aria-label="Toyota HiAce Premio, armada unggulan VANRENT">
+                    <div class="hx-stage">
+                        <div class="hx-road" aria-hidden="true"></div>
+                        <div class="hx-tab" aria-hidden="true"><span>ARMADA UNGGULAN</span><b><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.8 6.8 19.6l1-5.8L3.5 9.7l5.9-.9L12 3.5z"/></svg></b></div>
+                        <div class="hx-card hx-mode"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2"/><path d="M3 12h7M14 12h7M12 14v7"/></svg><span>Mobil + Driver</span></div>
+                        <div class="hx-shadow" aria-hidden="true"></div>
+                        <img class="hx-car" src="assets/premio.webp" alt="Toyota HiAce Premio putih" width="688" height="408" fetchpriority="high">
+                        <div class="hx-card hx-price"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12V4h8l10 10-8 8L3 12z"/><circle cx="7.5" cy="8.5" r="1.2"/></svg><div><small>HiAce Premio · mulai dari</small><strong id="hx-price">Rp1.500.000</strong></div></div>
+                    </div>
+                    <ul class="hx-pills">
+                        <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Armada maks. 5 tahun</li>
+                        <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>Bengkel resmi</li>
+                        <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>Driver profesional</li>
+                        <li><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Pick up / Drop off</li>
+                    </ul>
+                    <nav class="hx-cats" aria-label="Kategori armada">
+                        <a href="#armada"><span class="thumb"><img src="assets/avanza.webp" alt="" width="688" height="408" loading="lazy"></span><span class="lbl"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 16l1.5-5.5A2 2 0 0 1 8.4 9h7.2a2 2 0 0 1 1.9 1.5L19 16"/><path d="M3 16h18v3H3z"/></svg>MPV</span></a>
+                        <a href="#armada"><span class="thumb"><img src="assets/zenix.webp" alt="" width="688" height="408" loading="lazy"></span><span class="lbl"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 16l1.5-5.5A2 2 0 0 1 8.4 9h7.2a2 2 0 0 1 1.9 1.5L19 16"/><path d="M3 16h18v3H3z"/></svg>Hybrid</span></a>
+                        <a href="#armada" class="is-current" aria-current="true"><span class="thumb"><img src="assets/premio.webp" alt="" width="688" height="408" loading="lazy"></span><span class="lbl"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 16l1.5-5.5A2 2 0 0 1 8.4 9h7.2a2 2 0 0 1 1.9 1.5L19 16"/><path d="M3 16h18v3H3z"/></svg>Minibus</span></a>
+                    </nav>
                 </div>
             </div>
         </section>
@@ -289,6 +304,12 @@
                 d="M8 7.8c-.8 1.8.8 4.1 2.4 5.5 1.5 1.4 4 2.4 5.3 1.2l.6-1.1-2.7-1.4-.8 1c-1.4-.7-2.5-1.7-3.2-3l.6-.9L9 7.4Z"
                 fill="currentColor" stroke="none" />
         </svg><span>WhatsApp</span></a>
+    <dialog id="vehicle-modal" class="modal" aria-labelledby="vm-title">
+        <div class="modal-panel" tabindex="-1">
+            <button type="button" class="modal-close" aria-label="Tutup detail">×</button>
+            <div class="modal-body" id="vm-body"></div>
+        </div>
+    </dialog>
 </body>
 
 </html>
